@@ -1,41 +1,50 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Shivam%20Singh&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Engineer%20%E2%80%A2%20Backend%20%E2%80%A2%20Cloud%20%E2%80%A2%20AI%20Agents&descAlignY=58&descSize=18&animation=fadeIn" />
 
-- [![@shivamsingh's Holopin board](https://holopin.me/shivamsingh)](https://holopin.io/@shivamsingh)
-<h1 align="center">Hi 👋, I'm Shivam Singh</h1>
-<h3 align="center">A passionate frontend developer|COMPETITIVE CODER from India</h3>
-<img align="right" alt="Coding" width="400" src="coding.gif">
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shivam250702&label=Profile%20views&color=0e75b6&style=flat" alt="shivam250702" /> </p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=I+build+products+end+to+end+%E2%80%94+from+schema+to+pixels;Node.js+%2F+TypeScript+%E2%80%A2+React+%2F+Next.js+%E2%80%A2+PostgreSQL;Shipping+on+AWS%2C+Azure+%26+Cloudflare;Automating+the+boring+parts+with+AI+agents" />
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shivam250702" alt="shivam250702" /></a> </p>
+<a href="https://my-portfolio-shivam250702.vercel.app/"><img src="https://img.shields.io/badge/-Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=white" /></a >&nbsp;<a href="https://www.linkedin.com/in/shivam-singh-iiitmg/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a >&nbsp;<a href="mailto:shivamdotsingh@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a >&nbsp;<a href="https://www.buymeacoffee.com/shivam2507"><img src="https://img.shields.io/badge/-Buy%20me%20a%20coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black" /></a><img src="https://komarev.com/ghpvc/?username=shivam250702&label=views&color=58a6ff&style=flat-square" />
 
-- 🌱 I’m currently learning **INFORMATION TECHNOLOGY**
+</div>
 
-- 💬 Ask me about **HTML,CSS,JS,C,C++,NODEJS,PYTHON**
+```ts
+const shivam = {
+  role:       "Full-Stack Software Engineer",
+  education:  "B.Tech IT @ ABV-IIITM Gwalior",
+  location:   "India 🇮🇳",
+  ships:      ["Node/TS APIs", "React & Next.js", "Postgres", "AWS + Azure infra"],
+  exploring:  ["AI agents & dev tooling", "distributed systems"],
+  sharpening: ["LeetCode", "Codeforces", "CodeChef", "GFG"],
+  motto:      "If I do it twice, I write a bot for it.",
+};
+```
 
-- 📫 How to reach me **shivamdotsingh@gmail.com**
+### 🌍 Open source
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/shivam-singh-iiitmg/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/shivam-singh-1a8681243/" height="30" width="40" /></a>
-<a href="https://fb.com/https://www.facebook.com/profile.php?id=100085073474922" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/profile.php?id=100085073474922" height="30" width="40" /></a>
+<a href="https://github.com/ComposioHQ/composio"><img src="https://img.shields.io/badge/Composio-contributor-181717?style=flat-square&logo=github" /></a> <a href="https://github.com/CopilotKit/CopilotKit"><img src="https://img.shields.io/badge/CopilotKit-contributor-181717?style=flat-square&logo=github" /></a> <a href="https://github.com/gitroomhq/postiz-app"><img src="https://img.shields.io/badge/Postiz-contributor-181717?style=flat-square&logo=github" /></a> <a href="https://github.com/questdb/questdb"><img src="https://img.shields.io/badge/QuestDB-contributor-181717?style=flat-square&logo=github" /></a> <img src="https://img.shields.io/badge/KWoC-2023-ff6f00?style=flat-square" /> <a href="https://holopin.io/@shivamsingh"><img src="https://img.shields.io/badge/Holopin-badges-7c3aed?style=flat-square" /></a>
+
+### 🧰 Toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,react,nextjs,nodejs,express,tailwind,postgres,mysql,mongodb,redis,prisma,aws,azure,gcp,cloudflare,docker,linux,nginx,githubactions,git,vercel&perline=12&theme=dark" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a>  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>  </p>
+### 📈 Activity
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/shivam2507"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="shivam2507" /></a></p><br><br>
+<div align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shivam250702&theme=github_dark" />
+  <br/>
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Shivam250702&theme=github_dark" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shivam250702&theme=github_dark" />
+  <img height="160" src="https://streak-stats.demolab.com?user=shivam250702&theme=github-dark-blue&hide_border=true" />
+</div>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shivam250702/Shivam250702/output/github-snake-dark.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/Shivam250702/Shivam250702/output/github-snake.svg" />
+  </picture>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shivam250702&show_icons=true&locale=en&layout=compact" alt="shivam250702" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shivam250702&show_icons=true&locale=en" alt="shivam250702" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shivam250702&" alt="shivam250702" /></p>
-<p>
-<div align="center"> <img src="https://raw.githubusercontent.com/muhiqsimui/muhiqsimui/output/github-contribution-grid-snake.svg" /></div>
-</p>
-<!---
-Shivam250702/Shivam250702 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" />
